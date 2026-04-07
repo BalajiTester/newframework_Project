@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-08T00:43:58 IST" name="Default suite" finished-at="2026-04-08T00:44:58 IST" duration-ms="59934">
+    <groups>
+    </groups>
+    <test started-at="2026-04-08T00:43:58 IST" name="Default test" finished-at="2026-04-08T00:44:58 IST" duration-ms="59934">
+      <class name="testCases.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.LoginTest@4082ba93]" started-at="2026-04-08T00:43:58 IST" name="setup" finished-at="2026-04-08T00:44:03 IST" duration-ms="5266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String)[pri:0, instance:testCases.LoginTest@4082ba93]" started-at="2026-04-08T00:44:03 IST" name="loginTest" data-provider="loginData" finished-at="2026-04-08T00:44:14 IST" duration-ms="10698" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rakesh@test.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String)[pri:0, instance:testCases.LoginTest@4082ba93]" started-at="2026-04-08T00:44:14 IST" name="loginTest" data-provider="loginData" finished-at="2026-04-08T00:44:24 IST" duration-ms="10076" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wrong@test.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrong123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String)[pri:0, instance:testCases.LoginTest@4082ba93]" started-at="2026-04-08T00:44:24 IST" name="loginTest" data-provider="loginData" finished-at="2026-04-08T00:44:34 IST" duration-ms="10015" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String)[pri:0, instance:testCases.LoginTest@4082ba93]" started-at="2026-04-08T00:44:34 IST" name="loginTest" data-provider="loginData" finished-at="2026-04-08T00:44:44 IST" duration-ms="10411" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wrong@test.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String)[pri:0, instance:testCases.LoginTest@4082ba93]" started-at="2026-04-08T00:44:44 IST" name="loginTest" data-provider="loginData" finished-at="2026-04-08T00:44:57 IST" duration-ms="12777" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rakesh@test.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12345678]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.LoginTest@4082ba93]" started-at="2026-04-08T00:44:57 IST" name="tearDown" finished-at="2026-04-08T00:44:58 IST" duration-ms="579" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.LoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
